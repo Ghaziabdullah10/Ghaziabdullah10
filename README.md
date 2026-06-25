@@ -1,3 +1,7 @@
+# 💫 Hi 👋, I'm Ghazi Muhammad Abdullah
+A Passionate BSAI Student exploring AI, Machine Learning & Building Programming Skills.
+
+Email Me 👉 ✉️ **ghaziabdullah9876@gmail.com** For Contact/Collaboration/Project or Anything Else. 😊😊
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ghaziabdullah10) 
